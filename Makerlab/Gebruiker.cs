@@ -10,11 +10,12 @@ namespace Makerlab
         Medewerker,
         Labbeheerder
     }
-    public abstract class Gebruiker
+    public class Gebruiker
     {
         public string Name { get; protected set; } // Only set during init.
         public int Id { get; protected set; } // Only set during init.
         private List<Reservering> _reserveringen = new List<Reservering>();
         public IReadOnlyList<Reservering> Reserveringen {  get { return _reserveringen; } }
+        public Rol Rol { get; private set; }
     }
 }

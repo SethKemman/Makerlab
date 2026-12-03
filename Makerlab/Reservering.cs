@@ -14,7 +14,6 @@ namespace Makerlab
 
         public DateTime ReserveringStart { get; protected set; }
         public DateTime ReserveringEinde { get; protected set; }
-
         public TimeSpan ReserveringsDuur {  get; protected set; }
 
         private static void ValideerEisen(Apparaat Apparaat, Gebruiker Gebruiker)
