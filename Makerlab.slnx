@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="Makerlab.Tests/Makerlab.Tests.csproj" />
   <Project Path="Makerlab/Makerlab.csproj" />
 </Solution>
