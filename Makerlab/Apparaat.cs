@@ -4,7 +4,7 @@ using System.Text;
 
 namespace Makerlab
 {
-    public enum Status
+    public enum ApparaatStatus
     {
         Beschikbaar,
         InOnderhoud,
@@ -14,9 +14,9 @@ namespace Makerlab
     {
         public string Name { get; protected set; } // Only set during init.
 
-        public string LocatieInHetLab { get; protected set; }
+        public string Locatie { get; protected set; }
 
-        public Status Status { get; protected set; }
+        public ApparaatStatus Status { get; protected set; }
 
         public int MaxSessieDuur {  get; protected set; } //Set during init
 

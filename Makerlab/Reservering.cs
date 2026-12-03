@@ -19,7 +19,7 @@ namespace Makerlab
 
         private static void ValideerEisen(Apparaat Apparaat, Gebruiker Gebruiker)
         {
-            if (Apparaat.Status != Status.Beschikbaar)
+            if (Apparaat.Status != ApparaatStatus.Beschikbaar)
             {
                 throw new ApparaatStatusException(Apparaat);
             }
