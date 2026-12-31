@@ -361,3 +361,7 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Rider files. Lucas zij dat ik deze het best kon ignoren.
+.idea/
+*.db
