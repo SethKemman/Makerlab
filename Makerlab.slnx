@@ -1,4 +1,7 @@
 <Solution>
+  <Project Path="Makerlab.Application/Makerlab.Application.csproj" />
+  <Project Path="Makerlab.Domain/Makerlab.Domain.csproj" />
+  <Project Path="Makerlab.Infrastructure/Makerlab.Infrastructure.csproj" />
   <Project Path="Makerlab.Tests/Makerlab.Tests.csproj" />
-  <Project Path="Makerlab/Makerlab.csproj" />
+  <Project Path="Makerlab.Web/Makerlab.Web.csproj" />
 </Solution>

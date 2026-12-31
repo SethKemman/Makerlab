@@ -19,7 +19,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Makerlab\Makerlab.csproj" />
+    <ProjectReference Include="..\Makerlab.Application\Makerlab.Application.csproj" />
+    <ProjectReference Include="..\Makerlab.Domain\Makerlab.Domain.csproj" />
   </ItemGroup>
 
 </Project>
